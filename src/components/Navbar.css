@@ -1,0 +1,91 @@
+.navbar {
+  width: 100%;
+  height: 70px;
+  background-color: #111;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.navbar__logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #14c061; /* color tipo IMDb */
+}
+
+.navbar__links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+}
+
+.navbar__links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+.navbar__links a:hover {
+  color: #f5c518;
+}
+
+.navbar__user {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.navbar__avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 2px solid #14c061;
+}
+
+.navbar__username {
+  color: #fff;
+  font-size: 1rem;
+}
+
+/* espacio para que el contenido no quede tapado */
+body {
+  padding-top: 70px;
+}
+
+.navbar__links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar__links button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.navbar__links button:hover {
+  color: #01b634;
+}
+
+.login-btn, .logout-btn {
+  background: #14c061;
+  border: none;
+  border-radius: 5px;
+  padding: 0.4rem 0.8rem;
+  color: #111;
+  font-weight: bold;
+  cursor: pointer;
+}

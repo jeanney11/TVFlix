@@ -1,0 +1,48 @@
+/* Centrado de toda la página principal */
+body, html {
+  margin: 0;
+  padding: 0;
+  background-color: #4b6543; /* opcional */
+}
+
+#root {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start; /* o center si querés centrar también verticalmente */
+  min-height: 100vh;
+}
+
+.App {
+  width: 90%;
+  max-width: 1200px;
+}
+.titleHead {
+    font-size: 40px;
+    margin: 60px;
+    padding: 30px;
+    text-align: center;
+}
+/* hasta aqui*/
+
+.viewtrailer{
+    min-height: 700px;
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: flex-end;
+}
+
+.boton{
+    background-color: white;
+    outline: none;
+    border: 1px solid white;
+    padding: 10px 15px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.reproductor{
+    width: 100%;
+    height: 600px;
+}
